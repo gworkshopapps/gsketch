@@ -2,6 +2,18 @@
 
 Downloads for every version are on the [releases page](https://github.com/gworkshopapps/gsketch/releases).
 
+## 0.1.35 (2026-12-16)
+
+- **Smaller save files**: .gsk files are now saved compressed, about five times smaller. GSketch still opens older .gsk files. GCarve 0.1.70 and later open the new files; GSketch 0.1.34 and older can't.
+- **Change your keyboard shortcuts**: Edit › Settings › Keyboard shortcuts lets you search, set new keys, clear one, or reset them all. Menus, tooltips and the command palette show your keys.
+- **Windows installer**: GSketch-0.1.35-Windows-setup.exe installs GSketch for you on Windows 10 and 11, with Start menu and desktop shortcuts, .gsk file opening, and an uninstaller. The zips are still there for Windows 7 and portable use.
+- **Command line**: `gsketch info`, `cutlist`, `export` and `screenshot` work without opening a window (`gsketch --help`). AI assistants connected over MCP can also open and export files.
+- **Updates you can't miss**: when a new version is out, the Install box opens at start and the top bar shows a blue Update GSketch button.
+- **Send to GCarve** is now the main button at the right of the top bar.
+- Opening a file GSketch can't read now lists the kinds it does open, and an SVG that holds only a picture or only text says so.
+- Saves to your account happen at most once a minute while you work.
+- Tools with no key no longer show empty brackets in their tooltips.
+
 ## 0.1.34 (2026-12-10)
 
 - **Open .gsk files from Finder or Explorer**: double-click a model to open it in GSketch (on Windows after running `install.cmd`).
