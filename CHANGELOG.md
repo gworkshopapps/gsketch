@@ -2,6 +2,11 @@
 
 Downloads for every version are on the [releases page](https://github.com/gworkshopapps/gsketch/releases).
 
+## 0.1.37 (2026-12-17)
+
+- **SketchUp files that won't open say which SketchUp saved them**: the message now ends with the version (for example "SketchUp 2025"), so a problem report tells us which kind of file to look at. Meanwhile, saving the file as an older SketchUp version or exporting COLLADA (.dae) from SketchUp opens in GSketch.
+- **SketchUp files with only dimensions, text or guides** now open instead of being refused.
+
 ## 0.1.36 (2026-12-17)
 
 - **Mac: no more closing on Export**: when macOS doesn't open the Save or Open window (seen with Export Scaled Drawing (PDF)), GSketch now says so in the status bar and keeps running. Try the command again.
