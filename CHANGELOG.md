@@ -2,6 +2,10 @@
 
 Downloads for every version are on the [releases page](https://github.com/gworkshopapps/gsketch/releases).
 
+## 0.1.36 (2026-12-17)
+
+- **Mac: no more closing on Export**: when macOS doesn't open the Save or Open window (seen with Export Scaled Drawing (PDF)), GSketch now says so in the status bar and keeps running. Try the command again.
+
 ## 0.1.35 (2026-12-16)
 
 - **Smaller save files**: .gsk files are now saved compressed, about five times smaller. GSketch still opens older .gsk files. GCarve 0.1.70 and later open the new files; GSketch 0.1.34 and older can't.
