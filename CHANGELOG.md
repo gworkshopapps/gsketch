@@ -2,6 +2,12 @@
 
 Downloads for every version are on the [releases page](https://github.com/gworkshopapps/gsketch/releases).
 
+## 0.1.39 (2026-12-18)
+
+- **More SketchUp files open**: files saved by SketchUp 2020 without any components no longer come in empty, files with dashed tags (2019 and 2020) are no longer refused, and more files from SketchUp 4, 5 and 8 read.
+- **SketchUp text labels**: labels from SketchUp 2021 to 2027 come in with their leaders, and labels in older files land where they were.
+- **Clearer message**: when a SketchUp file has nothing to draw, the message lists what it does hold (pictures, section planes, unplaced components).
+
 ## 0.1.38 (2026-12-18)
 
 - **Big DXF and SVG drawings open**: up to 300,000 line pieces (it was 20,000). In a very big drawing, open lines that meet stay lines: select them and use Edit › Make Faces.
