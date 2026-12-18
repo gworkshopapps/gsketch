@@ -2,6 +2,13 @@
 
 Downloads for every version are on the [releases page](https://github.com/gworkshopapps/gsketch/releases).
 
+## 0.1.38 (2026-12-18)
+
+- **Big DXF and SVG drawings open**: up to 300,000 line pieces (it was 20,000). In a very big drawing, open lines that meet stay lines: select them and use Edit › Make Faces.
+- **Faster with big drawings**: drawings made of separate lines load quickly, and Push/Pull and redrawing a panel with thousands of holes no longer stall.
+- **Scrolling always zooms**: a new switch in Settings for mice with smooth scrolling that turned the view instead of zooming.
+- **Clearer messages**: an empty SketchUp file says what it lacks, and a crash report keeps the first error.
+
 ## 0.1.37 (2026-12-17)
 
 - **SketchUp files that won't open say which SketchUp saved them**: the message now ends with the version (for example "SketchUp 2025"), so a problem report tells us which kind of file to look at. Meanwhile, saving the file as an older SketchUp version or exporting COLLADA (.dae) from SketchUp opens in GSketch.
