@@ -2,6 +2,10 @@
 
 Downloads for every version are on the [releases page](https://github.com/gworkshopapps/gsketch/releases).
 
+## 0.1.41 (2026-12-19)
+
+- **Big SketchUp files open**: a large model made of many components (about 50 MB of model data or more) could be refused as having "nothing to draw", or come in with parts missing. Files up to about four times that size now come in whole, and a bigger one is refused with a message that says so.
+
 ## 0.1.40 (2026-12-19)
 
 - **Mac: the app no longer closes by itself while an Open or Save window is up**. This could happen when opening, saving or exporting a file, or when choosing Save as you quit.
