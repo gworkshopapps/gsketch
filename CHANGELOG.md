@@ -2,6 +2,10 @@
 
 Downloads for every version are on the [releases page](https://github.com/gworkshopapps/gsketch/releases).
 
+## 0.1.40 (2026-12-19)
+
+- **Mac: the app no longer closes by itself while an Open or Save window is up**. This could happen when opening, saving or exporting a file, or when choosing Save as you quit.
+
 ## 0.1.39 (2026-12-18)
 
 - **More SketchUp files open**: files saved by SketchUp 2020 without any components no longer come in empty, files with dashed tags (2019 and 2020) are no longer refused, and more files from SketchUp 4, 5 and 8 read.
