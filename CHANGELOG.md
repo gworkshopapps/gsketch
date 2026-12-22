@@ -2,6 +2,27 @@
 
 Downloads for every version are on the [releases page](https://github.com/gworkshopapps/gsketch/releases).
 
+## 0.1.42 (2026-12-22)
+
+**Please update: this version fixes ways work could be lost, and cut lists that could show a wrong size.**
+
+**Your work**
+- **A full disk no longer costs you your file**: saving or exporting over a file keeps the old one until the new one is written completely.
+- **Quitting**: after a quit that you cancelled, or whose save failed, a model you had answered "Don't Save" for could later close without asking. GSketch asks again now.
+- **The recovery copy** stays until you have answered "Restore unsaved work?".
+- **Models in your account**: two saves at the same moment could end up in the wrong model. They now go one after the other, and a model that is already open is shown instead of opened twice.
+
+**Sizes**
+- **Cut lists show 1/32 and 1/64 inch where a size needs it**: 23/32 plywood was listed as 3/4". Sizes that fit 1/16 look the same as before.
+- **Sizes set by variables keep the unit they were typed in**: 24 inches could turn into 24 mm on a device set to millimetres. Fractions such as 3/4" and counts work in variables too.
+- Boards standing at a slight angle, parts with a tenon and scaled cabinets are measured and laid out at their true size.
+- The box of a single-drawer cabinet clears the top panel, and Nest by shape keeps the wood grain along the sheet.
+
+**Also**
+- Text labels from SketchUp files keep their leader lines, and mirrored groups export to COLLADA the right way round.
+- On Windows, `install.cmd remove` deletes only GSketch's own files.
+- GSketch is free. After an export it may now show one quiet line about supporting it, at most once in 14 days, and never for Pro members.
+
 ## 0.1.41 (2026-12-19)
 
 - **Big SketchUp files open**: a large model made of many components (about 50 MB of model data or more) could be refused as having "nothing to draw", or come in with parts missing. Files up to about four times that size now come in whole, and a bigger one is refused with a message that says so.
