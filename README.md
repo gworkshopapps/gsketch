@@ -31,13 +31,15 @@ Homebrew (Mac): `brew tap gworkshopapps/tap && brew trust gworkshopapps/tap && b
 
 | Your computer | File |
 |---|---|
-| macOS (Apple Silicon and Intel) | `GSketch-0.1.42-macOS.dmg` |
-| Windows 10 / 11 (64-bit), installer | `GSketch-0.1.42-Windows-setup.exe` |
-| Windows 10 / 11 (64-bit), portable zip | `GSketch-0.1.42-Windows-x64.zip` |
-| Windows 7 / 8 (64-bit) | `GSketch-0.1.42-Windows-win7-x64.zip` |
-| Windows 7 / 8 / 10 (32-bit) | `GSketch-0.1.42-Windows-win7-x86.zip` |
-| Linux x86_64 | `GSketch-0.1.42-Linux-x86_64.tar.gz` |
-| Linux ARM64 (Raspberry Pi 4/5, ARM laptops) | `GSketch-0.1.42-Linux-aarch64.tar.gz` |
+| macOS (Apple Silicon and Intel) | `GSketch-0.1.43-macOS.dmg` |
+| Windows 10 / 11 (64-bit), installer | `GSketch-0.1.43-Windows-setup.exe` |
+| Windows 10 / 11 (64-bit), portable zip | `GSketch-0.1.43-Windows-x64.zip` |
+| Windows 7 / 8 (64-bit) | `GSketch-0.1.43-Windows-win7-x64.zip` |
+| Windows 7 / 8 / 10 (32-bit) | `GSketch-0.1.43-Windows-win7-x86.zip` |
+| Debian, Ubuntu, Mint (x86_64) | `GSketch-0.1.43-Linux-x86_64.deb` |
+| Debian, Ubuntu, Mint (ARM64) | `GSketch-0.1.43-Linux-aarch64.deb` |
+| Other Linux, x86_64 | `GSketch-0.1.43-Linux-x86_64.tar.gz` |
+| Other Linux, ARM64 (Raspberry Pi 4/5, ARM laptops) | `GSketch-0.1.43-Linux-aarch64.tar.gz` |
 
 `SHA256SUMS.txt` in the release lists a checksum for every file: `shasum -a 256 -c SHA256SUMS.txt`.
 
@@ -45,9 +47,10 @@ Homebrew (Mac): `brew tap gworkshopapps/tap && brew trust gworkshopapps/tap && b
 
 - **macOS:** open the .dmg, drag GSketch to Applications. It is signed and notarized by Apple, so it opens with no warning.
 - **Windows:** run the installer, or unzip a zip and run `gsketch.exe` (`install.cmd` in the zip adds shortcuts and opens `.gsk` files). It is not code-signed yet, so SmartScreen may say "unknown publisher": **More info → Run anyway**.
-- **Linux:** `tar xzf` the file, then run `./gsketch` (or `./install.sh` to add it to your applications menu).
+- **Debian, Ubuntu, Mint:** open the .deb, or run `sudo apt install ./GSketch-0.1.43-Linux-x86_64.deb`. `sudo apt remove gsketch` removes it.
+- **Other Linux:** `tar xzf` the file, then run `./gsketch` (or `./install.sh` to add it to your applications menu).
 
-GSketch checks for a new version when it starts and every hour, installs it and offers a restart. **Edit › Settings › Install updates by themselves** turns that off.
+GSketch checks for a new version when it starts and every hour and installs it for the next start; an urgent one offers a restart at once. (The .deb: press **Update GSketch** when it shows, and install the file it downloads.) **Edit › Settings › Install updates by themselves** turns that off.
 
 No account is needed on the desktop: models are `.gsk` files on your computer. To get the models you saved online, choose **Sign in** › **Sign in with your browser**: the website opens, you sign in there the way you always do (email link, passkey or password) and allow the computer; then **File › Open from Account** lists your models. The account is free: one G Workshop account for GSketch, GCarve and the other apps.
 

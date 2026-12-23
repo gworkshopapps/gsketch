@@ -2,6 +2,23 @@
 
 Downloads for every version are on the [releases page](https://github.com/gworkshopapps/gsketch/releases).
 
+## 0.1.43 (2026-12-22)
+
+**New: .deb packages for Debian, Ubuntu and Mint, for x86_64 and arm64.**
+
+**Linux**
+- **The .deb** adds GSketch to the menu with its icon, opens `.gsk` files with it, and brings in the libraries it needs. Install it by opening the file, or with `sudo apt install ./GSketch-0.1.43-Linux-x86_64.deb` (`aarch64` for ARM). `sudo apt remove gsketch` takes it out again.
+- With the .deb, "Update GSketch" downloads the next one and shows how to install it. The .tar.gz is still here and updates itself as before.
+- **The window opens on newer systems without a graphics driver**, such as Ubuntu 24.04 in a virtual machine.
+
+**Updates**
+- An update opens its box by itself only when it is urgent. For any other one the "Update GSketch" button at the top is enough.
+
+**Command line and AI agents**
+- In the Windows Command Prompt, sending the output to a file or another program works: `gsketch info model.gsk > info.txt` wrote an empty file.
+- `gsketch cutlist model.gsk | head` ends quietly on Mac and Linux.
+- `add_cabinet` takes sizes as text, such as `23/32in` or `18mm`. It used the standard size without saying so.
+
 ## 0.1.42 (2026-12-22)
 
 **Please update: this version fixes ways work could be lost, and cut lists that could show a wrong size.**
