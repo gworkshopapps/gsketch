@@ -2,6 +2,24 @@
 
 Downloads for every version are on the [releases page](https://github.com/gworkshopapps/gsketch/releases).
 
+## 0.1.45 (2026-12-24)
+
+**This version keeps your work safer: after a crash, every model you had open comes back, not only the one on screen.**
+
+**Your work**
+- **"Restore unsaved work?" brings back every tab** with unsaved changes, each in a tab of its own. Before, only the model on screen was kept, and work in the other tabs was lost.
+- **Work you haven't restored yet stays kept** while the question is open, and is offered again at the next start if you close it without an answer.
+- The copy is written about 3 seconds after a change, so the very last change before a crash can still be missing.
+
+**In the browser**
+- **The copy is on the disk at once.** It used to take the browser up to a minute, and a browser that stopped before that lost it. There is room for bigger models too.
+
+**Updates**
+- **A slow connection no longer stops an update.** The download was given up after 30 seconds. Now it takes the time it needs, goes on where it stopped when the connection breaks, and shows how far it is. If "Update GSketch" keeps failing in your version, download this one by hand once; the next ones install by themselves.
+
+**The manual**
+- New: what happens when you use the same account model on two computers.
+
 ## 0.1.44 (2026-12-24)
 
 **Please update: this version fixes sizes and parts that could come out wrong.** It comes from a full review of the program.
