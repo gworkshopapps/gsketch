@@ -2,6 +2,24 @@
 
 Downloads for every version are on the [releases page](https://github.com/gworkshopapps/gsketch/releases).
 
+## 0.1.47 (2026-12-24)
+
+**More SketchUp files from 2020 and older open, and GSketch says so when a file can't be read or only partly.**
+
+**SketchUp files (2020 and older)**
+- **Files with dimensions keep their model.** When a dimension was stored before the corner it measures from, everything that stood in the model itself was left out, or the file did not open at all. If an old .skp file came in empty or incomplete, please try it again.
+- **Files whose tags carry a texture open.** They were refused before.
+- **You are told when something is missing.** If a file holds an object GSketch can't read yet, for example a radius dimension, the part before it opens and the status bar says that something may be missing. Before, nothing was said.
+
+**Opening files**
+- **A double-clicked file that can't be read shows why.** Before, GSketch started with the sample model as if nothing were wrong.
+
+**Drawing**
+- **Arc and Rotated Rectangle** always draw. With the second point on certain corners, nothing appeared.
+
+**Linux**
+- The update window for the .deb package says what it does: it downloads the new package and shows how to install it.
+
 ## 0.1.46 (2026-12-24)
 
 **This version stops one computer from saving an older model over newer work from another one.**
