@@ -2,6 +2,24 @@
 
 Downloads for every version are on the [releases page](https://github.com/gworkshopapps/gsketch/releases).
 
+## 0.1.46 (2026-12-24)
+
+**This version stops one computer from saving an older model over newer work from another one.**
+
+**Models in your account**
+- **GSketch asks before it writes over a newer version.** Did you save the model on another computer, or in another browser window, after you opened it here? Then nothing is written until you choose:
+  - **Keep both** saves yours as a copy beside it.
+  - **Use that one** opens the other version and drops your changes here.
+  - **Replace it** saves yours in its place.
+- **Saving by itself never decides this for you.** Your work stays open and unsaved until you answer.
+- **Earlier versions**: a version that was written over from another computer stays for up to 90 days. File › Open from Account… › Earlier versions opens a copy of it or puts it back.
+- A model that was deleted on the other computer can be saved again from here.
+
+Update GSketch on every computer you use: older versions still save without asking.
+
+**The manual**
+- "Use the same account model on two computers" describes the new way.
+
 ## 0.1.45 (2026-12-24)
 
 **This version keeps your work safer: after a crash, every model you had open comes back, not only the one on screen.**
