@@ -2,6 +2,50 @@
 
 Downloads for every version are on the [releases page](https://github.com/gworkshopapps/gsketch/releases).
 
+## 0.1.44 (2026-12-24)
+
+**Please update: this version fixes sizes and parts that could come out wrong.** It comes from a full review of the program.
+
+**Check these again before you cut:** cut lists and cut files of parts with a notch or strip cut from an edge, parts cut or recessed on both faces, metric projects (sizes were up to 0.2 mm off), and anything where you typed a fraction of a foot, or feet and inches after a minus or a times sign.
+
+**Sizes you type**
+- **Fractions of a foot or a millimeter** are read right: `4 1/2'` came out as 48 in instead of 54, and `1/2mm` as half an inch.
+- **Feet and inches count as one length**: `10' - 2'6"` is 7' 6", `2*4'6"` is 9'. In a metric project, `4'6` works too.
+- **A typed push, turn, offset or section cut goes the way you say** when the mouse hasn't moved since the click. `-1/4` could go out instead of in.
+- **An edge's length**, typed in Entity Info for a board, moves the whole end. It used to pull one corner and twist the board.
+
+**Drawing on boards**
+- **A rectangle from a board's edge** (also a pie or freehand shape) and **lines that close on a face** now cut that face. Push it and you get a notch or a pocket. Before, the shape lay on top and made a second part inside the board.
+- **A notch or strip pushed right through** is cut out of the far side too, so cut lists and exports show it.
+- **A recess drawn round a hole** keeps the hole.
+- **Solid Tools**: where a bar goes right through a post, the result could have the wrong shape.
+- **Round Corners** with half the board's width makes a proper solid when pushed.
+
+**Cut lists, sheets and exports**
+- **Metric sizes are exact**: a 500 mm part was listed as 500.1 mm.
+- **Parts cut on both faces** (a panel recessed front and back, a divider with dadoes on both sides) are exported whole. Pockets that don't go through are no longer exported as holes.
+- **Imported parts** of one thickness share their sheets again.
+- **Sheets for CNC** says how many parts are too big for a sheet.
+- **Cabinets**: in a drawer bank, and with drawers below doors, the lowest drawer front sits in line with the others. Its size was right, its place was not. A cabinet kept in the Library keeps its hardware and edge banding. For an older cabinet, use Edit Cabinet › Rebuild.
+- **Materials**: a board painted on one side only is listed with that material.
+- **The cut list CSV** shows accented letters correctly in Excel.
+
+**Your work**
+- **"Don't Save"** counts only for the quit you gave it in. Work done after a quit that didn't go through is asked about again.
+- **"Restore unsaved work?"** closed without an answer is really asked again at the next start.
+- **Save and close** closes the tab you asked about, even if you have moved to another one.
+- **Open the Sample Model** opens in a tab of its own when you have unsaved work.
+- **Two tabs** can no longer save over each other's file.
+- **Models in your account** are saved again by themselves after a failed save or a new sign-in.
+- Two crashes are gone: grouping or deleting a face while an offset or push was under way, and 3D Text after switching tabs.
+
+**Also**
+- **Ctrl+C, Ctrl+X and Ctrl+V** work in the 3D view on Windows and Linux.
+- **Variables and tag names** can be typed in the side panel again.
+- **Move with a copy**, then Esc: the copy goes away instead of staying hidden on top of the original. Notes and dimensions stay with the original.
+- **Opening files**: SketchUp components with their own overall scale, COLLADA faces with holes, triangle strips, and STL files that were refused before.
+- **Command line**: a mistyped option is reported, and an export never writes over the file it reads. A COLLADA export with textures has to be named `.zip`.
+
 ## 0.1.43 (2026-12-22)
 
 **New: .deb packages for Debian, Ubuntu and Mint, for x86_64 and arm64.**
