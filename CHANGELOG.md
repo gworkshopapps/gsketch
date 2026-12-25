@@ -2,6 +2,42 @@
 
 Downloads for every version are on the [releases page](https://github.com/gworkshopapps/gsketch/releases).
 
+## 0.1.48 (2026-12-25)
+
+**Cut lists, cut files and unsaved work are safer. If you cut from GSketch, please update.**
+
+**Cut lists and cut files**
+- **Boards with grooves on both faces keep their outline.** The cut file could have a groove cut right through, or lose a notch or a hole.
+- **A tenon is part of the cut outline.** Before, only the rail without it was drawn.
+- **Parts with a sloped edge** are measured along their straight side, with the grain that way. A 48 × 24 side could be listed as 53 1/8 × 22 3/4.
+- **A cabinet that gets another width, depth or height** (typed, or through a variable) keeps the thickness of its boards, its paint and its variables. Before, the boards were stretched with it: 3/4" became 0.9".
+- **Parts as long or wide as the sheet** (96" on a 4 × 8) are laid out. They were left out as "bigger than a sheet".
+- **Parts of the same size but another shape** have rows and numbers of their own, and a board with a groove is no longer counted with a plain one.
+- **Hidden parts**, and parts on a hidden tag, are left out of the Cut List, the sheets, the cut files, STL, COLLADA and the scaled drawing. The Cut List says how many.
+- **L-shaped faces from OBJ and COLLADA files** keep their shape.
+
+**Your work**
+- **Two GSketch windows no longer delete each other's safety copies.** The same goes for two browser tabs. After a crash, the work of every window is offered again.
+- **Save asks before it replaces a file that changed** since you opened it, in another window or on another computer.
+- **Very big models** come back after a crash too, and a large .gsk you saved opens again.
+- **My parts** added in two windows are all kept.
+
+**Editing**
+- **No more crash when the group you work in goes out of view** (hidden in the Outliner, by a tag, a scene or an undo). GSketch leaves the group.
+- **Ctrl+Z, Ctrl+C or an Alt-drag no longer change what Push/Pull does.** Only a tap on the key does.
+- **In a front or side view, shapes stand upright.** Rectangles and circles were drawn flat on the ground, where you couldn't see them. A typed size goes to the side the cursor is on.
+- **Groups can be grouped,** and painting a cabinet paints all of its parts.
+- **Rotate, 3D Text, Section Plane and drawing** use the face you click on a group too.
+- **Locked groups** can't be exploded, resized or cut either. **Unhide All** also finds what is hidden inside other groups.
+- **Make Group, Copy, Delete, Explode and Soften** are quick on big imported models. They could freeze GSketch for minutes.
+- **On a tablet, two fingers zoom and pan** without drawing.
+
+**Windows and command line**
+- Uninstalling while GSketch is open asks you to close it first.
+- `gsketch screenshot` reports a file it can't open.
+
+The manual now has a page with what GSketch can't do yet.
+
 ## 0.1.47 (2026-12-24)
 
 **More SketchUp files from 2020 and older open, and GSketch says so when a file can't be read or only partly.**
