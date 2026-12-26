@@ -2,6 +2,37 @@
 
 Downloads for every version are on the [releases page](https://github.com/gworkshopapps/gsketch/releases).
 
+## 0.1.50 (2026-12-25)
+
+**Cut lists, saved parts and unsaved work are safer again. If you cut from GSketch, please update.**
+
+**Sizes and cut lists**
+- **Typing a new length for a rectangle's edge keeps it square.** Only one corner moved before, and the part was cut out of square.
+- **Boards of the same size with different holes** have rows and numbers of their own.
+- **A cut that can't be made is refused.** Solid Tools and Cut Dado said "done" and left a broken board, for example when a dado ran into a hole.
+- **A resized part goes into the library at the size you gave it.** It was saved at its old size.
+- **A turned group can't be bent any more** by typing one size for it. GSketch says what to do instead.
+- **A cabinet driven by a variable keeps what you added to it,** such as a handle.
+- **Paint and grain stay** when you cut a pocket into the painted side, **hardware** counts the doors, drawers and shelves that are there, and a hollow inside a block is no longer listed as a part.
+
+**Your work**
+- **"Save changes?" stays with the tab it is about.** While a model was being saved to your account, the question could end up on another tab, and Don't Save threw that tab's work away.
+- **No hidden copies.** Giving up a paste with Esc, pasting twice, or undoing a copy left it exactly on top of the original, and the cut list counted both.
+- **On a tablet, a pinch no longer takes back your last edit.**
+- **After you delete a model from your account,** the list shows the others again. It said there were none.
+- **New** leaves a saved model open in its own tab.
+
+**Drawing**
+- **Press, drag and let go** draws a shape, with the mouse and with a finger.
+- **A size typed right after you draw** changes the shape you just drew.
+- **Two sizes with decimal commas:** 60,5 x 40,5.
+- An STL, OBJ, SVG or DXF you open first is a model of its own, not a part standing in the sample house.
+
+**Easier to find and read**
+- Units are in Settings and in the command search.
+- Buttons that were still English are translated, and messages say what to do.
+- The Cut List shows lengths and widths in small windows. On a phone, the first view fills the screen.
+
 ## 0.1.49 (2026-12-25)
 
 **Your work is safer, and exact sizes can be typed on a tablet. Please update.**
