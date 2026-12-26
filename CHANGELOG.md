@@ -2,6 +2,31 @@
 
 Downloads for every version are on the [releases page](https://github.com/gworkshopapps/gsketch/releases).
 
+## 0.1.49 (2026-12-25)
+
+**Your work is safer, and exact sizes can be typed on a tablet. Please update.**
+
+**Unsaved work**
+- **The safety copy no longer waits for a pause.** It was written 3 seconds after your last change, so if you worked without stopping there was none after a crash. Now it is at most about 10 seconds behind.
+- **Delete and other keys no longer reach the model behind an open question.** With "Save changes?" open, Delete could remove the selected parts.
+
+**3D printing**
+- **Export STL now asks for the unit:** Millimeters (3D printing) or Inches. Until now the file was always in inches, and 3D printing programs opened the model 25 times too small.
+- The file says which unit it is in, so GSketch opens it at the right size again.
+- **If you use the command line or an AI agent:** `stl` now writes millimeters. Use `stl-in` for inches as before.
+
+**Typing**
+- **Click or tap the Measurements box** to type a size in a real text field. On a tablet this opens the keyboard.
+- **Notes are typed in a real text field too,** so you can move the cursor, paste, and write Chinese, Japanese and Korean.
+- **Chinese, Japanese and Korean letters show** in notes, names and the scaled drawing, whatever language GSketch is in. Many were empty boxes before.
+- **A line can be typed as x,y,z** along the axes, without pointing first.
+
+**Push/Pull**
+- Click a face and type a size without moving: the face comes toward you. A rectangle on the ground went down instead of up.
+
+**In the browser, on a tablet**
+- **A tap counts once.** Every tap counted twice, so Push/Pull ended as soon as it began.
+
 ## 0.1.48 (2026-12-25)
 
 **Cut lists, cut files and unsaved work are safer. If you cut from GSketch, please update.**
