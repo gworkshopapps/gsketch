@@ -2,6 +2,14 @@
 
 Downloads for every version are on the [releases page](https://github.com/gworkshopapps/gsketch/releases).
 
+## 0.1.51 (2026-12-28)
+
+**If you keep models in your account and use Save As on the desktop, please update.**
+
+- **Save As no longer touches the original in your account.** A model opened from your account and saved under a new name stayed linked to the original. GSketch then saved your changes to the copy over the original, also by itself. Now the copy is a model of its own.
+- If this happened to you: File › Open from Account › Earlier versions has what the original was before.
+- In the browser, one notice instead of two when the browser resets the graphics.
+
 ## 0.1.50 (2026-12-25)
 
 **Cut lists, saved parts and unsaved work are safer again. If you cut from GSketch, please update.**
