@@ -2,6 +2,13 @@
 
 Downloads for every version are on the [releases page](https://github.com/gworkshopapps/gsketch/releases).
 
+## 0.1.52 (2026-12-28)
+
+- **Updates install more reliably on Windows.** If another program, such as a virus scanner, holds GSketch's file for a moment, the update now waits and tries again instead of giving up. The list of checksums is asked for again too when GitHub doesn't answer.
+- Open… no longer asks to save your changes first: the file opens in a tab of its own and your model stays open.
+- Two sizes typed for a rectangle, such as 24,36, show both beside the box.
+- On a Mac the icon in the Dock keeps its size while GSketch runs. The Windows icon has a picture for screens set to 150 %.
+
 ## 0.1.51 (2026-12-28)
 
 **If you keep models in your account and use Save As on the desktop, please update.**
