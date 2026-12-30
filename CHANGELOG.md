@@ -2,6 +2,14 @@
 
 Downloads for every version are on the [releases page](https://github.com/gworkshopapps/gsketch/releases).
 
+## 0.1.53 (2026-12-30)
+
+**The Measurements box tells the truth after you type a size.**
+
+- **After typing an exact size and pressing Enter, the box shows that size.** It went on showing the last size under the mouse, so a rectangle typed as 24,12 could read 13'. The shape itself was always right.
+- **The cursor in the Measurements box and in notes is a line again.** It showed as a small empty box.
+- **American spelling everywhere in English:** color, center, gray, meters. Sheet prices you saved for gray stock carry over.
+
 ## 0.1.52 (2026-12-28)
 
 - **Updates install more reliably on Windows.** If another program, such as a virus scanner, holds GSketch's file for a moment, the update now waits and tries again instead of giving up. The list of checksums is asked for again too when GitHub doesn't answer.
