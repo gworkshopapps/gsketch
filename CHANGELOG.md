@@ -2,6 +2,23 @@
 
 Downloads for every version are on the [releases page](https://github.com/gworkshopapps/gsketch/releases).
 
+## 0.1.55 (2026-12-31)
+
+**If you cut from GSketch, please update. Some boards were listed at a wrong size.**
+
+**Check cut lists made with 0.1.54 or older before you cut: count, thickness, length and width of each row.** Open the file in this version and look at its cut list again; you don't have to change anything in the drawing.
+
+- **A board made shorter could keep its old length in the cut list.** It happened when the end was pushed in past something drawn on the board: a line, a rectangle, a divided edge. The drawing itself can still show a thin leftover there; the cut list, the sheets and the cut files don't count it any more.
+- **Two different boards could share one row,** for example a side with two dadoes on one face and a divider with one on each face, or a left and a right side. Parts share a row now only when one fits exactly on the other.
+- **Two loose boards with a line drawn from one to the other** counted as one long part.
+- **A narrow board marked off with lines on both wide sides** could be listed with its width as its thickness.
+- **Edit Cabinet keeps what you drew in the cabinet.** Without a group around it, it was deleted, also when a variable changed the cabinet's size.
+- **Paste brings back the size you copied.** A stretched group could come back at twice its size.
+
+One case is still open: if two shapes are drawn right against or over each other on a board and you push its end in through both, check that board's length.
+
+A cabinet with one of its boards exploded is a plain group from then on: Edit Cabinet no longer builds over your work on that board.
+
 ## 0.1.54 (2026-12-31)
 
 **If you cut from GSketch, please update. Some boards that are cut into on both faces came out wrong.**
