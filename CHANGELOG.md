@@ -2,6 +2,49 @@
 
 Downloads for every version are on the [releases page](https://github.com/gworkshopapps/gsketch/releases).
 
+## 0.1.54 (2026-12-31)
+
+**If you cut from GSketch, please update. Some boards that are cut into on both faces came out wrong.**
+
+**Which boards, and what to do**
+- **Hit:** boards with a dado, pocket or other cut in both faces, and boards with a hole inside a pocket or counterbore. On those, a hole could be missing or as wide as its counterbore, and a shallow cut at the edge, such as a hinge gain, could become a notch right through.
+- **Not hit:** plain boards, boards cut into on one face with ordinary through holes, and cabinets as Draw › Cabinet builds them.
+- **Before you cut such a board, export it again or send it to GCarve again.** The model itself was always right; only the flat shape made from it was wrong.
+
+**Sizes**
+- **5'-3" is five feet three.** With the dash, as on US drawings, it was read as 5 feet minus 3 inches. 5-3/4 and 5' 3-1/2" work too. With spaces it still subtracts: 24 - 3/4.
+- **Sizes typed in different units stay right.** After a switch between inches and millimeters, a second size driven by a variable could be read in the old unit, and a count such as n = 3 could be taken for 3 mm.
+- **23/32 is shown as 23/32,** in dimensions, in Entity Info and on the scaled drawing. It was rounded to 3/4.
+- **A length typed for an edge changes that part.** With loose parts beside each other in one group, it could change another one.
+- **Explode keeps a driven board's shape** when its group is turned or scaled.
+- **Sizes typed inside a resized group are the sizes you see.** In a board sized from 96 to 48 in, a typed 1 came out as 1/2.
+- **Dimensions follow** when you type a size, a length or a radius, change a variable or edit a cabinet. They kept the old number.
+- **A rectangle at or past an inner corner of a face cuts it,** for example at the toe-kick notch of a cabinet side. It lay on top, and the pocket was missing.
+- **A renamed variable still drives its sizes.**
+- A radius typed for the rounded corner of a finished board is refused, as it would bend its faces.
+
+**Cut list**
+- **Boards with a hole or dado in another place have rows and numbers of their own.** A small hole a little further along counted as the same part.
+- **Drawer sides and ends are lower by the thickness of the drawer bottom,** which goes under them. The finished box is as high as in the model now. Cabinets you already have stay as they are until you rebuild them with Edit Cabinet.
+- **Hinges, pulls and shelf pins are counted** for doors and shelves you renamed or made unique.
+- With panels thicker than 3/4 in, the top drawer box stays clear of the top.
+
+**Your model**
+- **Select All leaves hidden parts alone.** Delete removed them too, unseen.
+- **A copy still in your hand goes when you choose another command.** It could stay exactly on the original, and the cut list counted both.
+
+**Opening files**
+- **Two parts that touch keep the face between them** when you open an OBJ made of four-sided faces.
+- **COLLADA files that don't say which way is up, or have X up, stand upright.** Some glTF files no longer bring a part in twice.
+- **Parts inside more than 16 groups in each other** are shown, listed and exported.
+- 2D drawings of 4,000 to 20,000 pieces come in at once instead of freezing the window.
+
+**Also**
+- A tilted cabinet with a driven size can no longer make GSketch hang.
+- **A component you keep but have not placed** no longer gets wrong parts when you rebuild a cabinet it holds.
+- A board with one hidden face goes whole into a COLLADA file.
+- After a sudden end with unsaved work, the safety copy stays.
+
 ## 0.1.53 (2026-12-30)
 
 **The Measurements box tells the truth after you type a size.**
